@@ -21,7 +21,7 @@
 <main>
 <article class="aeon-ci-privacy">
   <h1>AEON Creator Intelligence — Privacy Notice</h1>
-  <p><em>Last updated: 22 December 2026</em></p>
+  <p><em>Last updated: 23 December 2026</em></p>
 
   <h2 id="controller">1. Who is responsible and how to contact us</h2>
   <p>AEON Creator Intelligence is an internal tool of the AEON Athletics brand, operated by Aeon Athletics Group, trgovina in
@@ -79,14 +79,14 @@
   <p>Only authorised members of our marketing team, each with a personal account and a role. Their actions are logged.
   We do not sell this data and we do not export it from the tool. Saved contact e-mail addresses can be seen only by
   staff whose role allows them to work with creators, not by read-only accounts.</p>
-  <p>The tool does not send data to Anthropic or any other AI provider, and we do not use Anthropic's AI assistant
-  to process data obtained from Meta when operating the tool. While the tool was being built and prepared for app
+  <p>The tool does not send data to Anthropic or any other AI provider, and no AI model processes creator data as part of
+  how the tool works. Our staff use Anthropic's AI assistant (Claude), through an individual subscription, to build, administer and check the tool; during that work it
+  can see what administration screens, logs and test results show, which can include data obtained from Meta. While the tool was being built and prepared for app
   review (November 2026), our staff used Anthropic's AI assistant, which processed some of this data, mainly
   identifiers of our own Facebook Page and Instagram account and Meta's test data. On 25 November 2026, the day the
   tool started receiving real data from Meta, the assistant also processed the results of a few test queries while a
   technical fault was being fixed: public profile data and aggregated statistics of 3 creators and the usernames of
-  5 creators. We removed that data from our development files the same day; since then the assistant works only with
-  invented test data. While TikTok was being added (30 November to 1 December 2026), the assistant worked with
+  5 creators. We removed that data from our development files the same day. While TikTok was being added (30 November to 1 December 2026), the assistant worked with
   invented test data and with the counts and error codes of our own test calls to TikTok; it was also shown the
   Instagram usernames of 4 creators and whether a TikTok account linking back to them had been found. It did not
   receive TikTok profile data or statistics of any creator.</p>
@@ -100,7 +100,9 @@
   <p>Profile pictures are shown directly from Meta's servers through a temporary link that Meta provides and that
   expires after a few days. We keep only that link, with the creator's other data, and never store the image.</p>
   <p>The separate version of the tool that we provide to Meta for its app review is also hosted by Render in
-  Frankfurt. It keeps data only in memory during a session of up to 30 minutes and does not save it.</p>
+  Frankfurt. It keeps data only in memory during a session of up to 30 minutes and does not save it. For the affiliate
+  account check we use a second test version,
+  also on Render in Frankfurt, with its own database operated by Render.</p>
 
   <h2 id="retention">6. How long we keep it</h2>
   <ul>
@@ -136,8 +138,9 @@
   caption, the tool looks for the AEON name and discount codes and keeps only the matched word with up to 60 characters
   on each side of each match, so a short caption can be kept in full. Our staff can mark whether a match is correct.</p>
   <p><strong>Where it comes from.</strong> From you, from posts our staff see on Instagram, and from AEON's affiliate and sales systems (discount codes).
-  The tool does not currently read your posts, tags or mentions automatically from Instagram, and it receives no
-  affiliate data from Meta. If we introduce automatic checks, we will update this notice before they start.</p>
+  The live tool does not currently read your posts, tags or mentions automatically from Instagram, and it receives
+  no affiliate data from Meta. For Meta's app review, a separate test version reads through Meta's Instagram API the
+  text, link, date and type of recent public posts of one test account whose owner accepted test terms, to look for the AEON name, a test code or a test word. For a matching post it keeps the link, date, type, username, the matched word with a short excerpt, a one-way fingerprint of the text and our staff's review; for other posts it keeps the post identifier, a one-way fingerprint and the date read. Meta's reviewers receive a limited account for this test version. If we introduce automatic checks for members, we will update this notice before they start.</p>
   <p><strong>Why and on what basis.</strong> To run the programme, attribute codes and check the content published
   about AEON: our legitimate interest in running the programme and verifying that content (Article 6(1)(f) GDPR) and,
   where you have a programme agreement with us, its performance (Article 6(1)(b)). A person reviews the results; no decision is taken automatically.</p>
